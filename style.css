@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #002f4b, #007a4d);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* ===== SECCIÓN DE INICIO ===== */
+.inicio {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.inicio h1 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.inicio p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  width: 70%;
+  max-width: 600px;
+}
+
+.inicio button {
+  background: #00b37d;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.inicio button:hover {
+  background: #009060;
+  transform: scale(1.05);
+}
+
+/* ===== SECCIÓN DE EJERCICIOS ===== */
+.ejercicios {
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.ejercicios h2 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.contenedor-ejercicios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.tarjeta {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 2rem;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.tarjeta:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+/* ===== MODAL ===== */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.7);
+}
+
+.modal-contenido {
+  background-color: #004c3f;
+  margin: 8% auto;
+  padding: 2rem;
+  border-radius: 20px;
+  width: 85%;
+  max-width: 600px;
+  text-align: center;
+  color: white;
+}
+
+#cerrarModal {
+  float: right;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* ===== VIDEO ===== */
+.video-container {
+  margin-top: 1rem;
+  width: 100%;
+}
+
+#videoPlayer {
+  width: 100%;
+  border-radius: 12px;
+  outline: none;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #001e2d;
+  margin-top: 3rem;
+}
+
+/* ===== ANIMACIÓN ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.logo {
+  width: 120px;         /* tamaño del logo */
+  height: auto;
+  margin-bottom: 15px;  /* espacio entre logo y título */
+  border-radius: 50%;   /* si quieres que sea redondeado */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); /* sombra suave */
+}

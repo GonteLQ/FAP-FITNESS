@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAP FITNESS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SECCIÓN DE INICIO -->
+ <header class="inicio" id="inicio">
+  <img src="logo.png" alt="Logo FAP FITNESS" class="logo">
+  <h1>FAP FITNESS</h1>
+  <p>Entrena tu cuerpo, fortalece tu mente y supera tus límites con nosotros.</p>
+  <button id="entrarBtn">Entrar</button>
+</header>
+
+
+  <!-- SECCIÓN DE EJERCICIOS -->
+  <section class="ejercicios" id="ejercicios">
+    <h2>Ejercicios Adaptados</h2>
+    <div class="contenedor-ejercicios">
+
+      <div class="tarjeta" 
+           data-titulo="Cardio Adaptado"
+           data-info="Mejora tu resistencia con movimientos suaves y rítmicos, como pedaleo manual o caminata asistida."
+           data-video="videos/cardio.mp4">
+        🫀 <h3>Cardio Adaptado</h3>
+      </div>
+
+      <div class="tarjeta" 
+           data-titulo="Fuerza y Tonificación"
+           data-info="Trabaja con bandas elásticas o pesas ligeras para fortalecer músculos sin forzar las articulaciones."
+           data-video="videos/fuerza.mp4">
+        💪 <h3>Fuerza y Tonificación</h3>
+      </div>
+
+      <div class="tarjeta" 
+           data-titulo="Flexibilidad y Equilibrio"
+           data-info="Mejora tu postura y movilidad con estiramientos guiados y ejercicios de balance en silla."
+           data-video="videos/flexibilidad.mp4">
+        🧘 <h3>Flexibilidad y Equilibrio</h3>
+      </div>
+
+      <div class="tarjeta" 
+           data-titulo="Movilidad Funcional"
+           data-info="Enfocado en movimientos diarios, como levantarse, girar o alcanzar objetos, con apoyo y seguridad."
+           data-video="videos/movilidad.mp4">
+        ♿ <h3>Movilidad Funcional</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal">
+    <div class="modal-contenido">
+      <span id="cerrarModal">&times;</span>
+      <h3 id="modalTitulo"></h3>
+      <p id="infoTexto"></p>
+      <div class="video-container">
+        <video id="videoPlayer" controls></video>
+      </div>
+    </div>
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+ <footer>
+  <div class="motivacion">
+    <p>"La inclusión no es un favor, es una forma de entrenar el corazón ❤️"</p>
+  </div>
+
+  <div class="contacto">
+    <h3>Contáctanos</h3>
+    <p>📸 Instagram: <a href="https://www.instagram.com/fapfi_tness/" target="_blank">@fapfitness</a></p>
+    <p>📞 Teléfono: +57 301 5216427</p>
+    <p>📧 Correo: ortizcondefelipe@gmail.com</p>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
